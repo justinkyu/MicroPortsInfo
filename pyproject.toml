@@ -22,4 +22,5 @@ classifiers = [
 microportsinfo = "microportsinfo.cli:main"
 
 [tool.setuptools]
+license-files = []
 packages = ["microportsinfo"]
